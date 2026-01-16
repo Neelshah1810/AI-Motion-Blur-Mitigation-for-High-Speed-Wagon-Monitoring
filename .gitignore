@@ -15,10 +15,8 @@ __pycache__/
 *.pyo
 .Python
 
-# Model Weights (too large for Git, download separately)
-models/weights/*.pth
-models/weights/*.pt
-!models/weights/.gitkeep
+# Model Weights - Now tracked with Git LFS
+# (Previously excluded, now included for LFS)
 
 # Node.js
 frontend/node_modules/
@@ -43,9 +41,6 @@ Desktop.ini
 
 # Outputs & Temporary Files
 outputs/
-inputs/*.mp4
-inputs/*.avi
-inputs/*.mov
 logs/
 temp_*.jpg
 temp_*.json
