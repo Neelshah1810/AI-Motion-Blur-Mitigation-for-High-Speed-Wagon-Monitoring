@@ -3,7 +3,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/sD9TLgQxgwA?si=bt4LSEH19ZbqNeH7)
 [![Medium](https://img.shields.io/badge/Medium-Complete_Article-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@neelshah18102004/ai-motion-blur-mitigation-for-high-speed-wagon-monitoring-ea88e43f1903)
 [![Medium](https://img.shields.io/badge/Medium-Deblur_Article-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@varunpatels2004/how-neural-network-learns-to-undo-the-blur-4751bbf86f29)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neelshah1810/AI-Motion-Blur-Mitigation-for-High-Speed-Wagon-Monitoring)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neelshah1810/AI-Motion-Blur-Mitigation-for-High-Speed-Wagon-Monitoring.git)
 
 
 
