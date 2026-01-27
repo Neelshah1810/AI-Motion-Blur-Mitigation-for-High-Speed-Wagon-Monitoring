@@ -1,5 +1,10 @@
 # 🚂 Railway Wagon Inspection System
 
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/sD9TLgQxgwA?si=bt4LSEH19ZbqNeH7)
+[![Medium - Complete Article ](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@neelshah18102004/ai-motion-blur-mitigation-for-high-speed-wagon-monitoring-ea88e43f1903)
+[![Medium - Deblur Article](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@varunpatels2004/how-neural-network-learns-to-undo-the-blur-4751bbf86f29)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](your-github-repo-url)
+
 An AI-powered railway wagon inspection system that processes video footage to automatically detect wagons, assess image quality, enhance blur/low-light frames, detect door conditions, identify damage, and extract wagon numbers via OCR.
 
 ---
@@ -484,10 +489,24 @@ The UI uses an Indigo/Violet color scheme:
 
 **Missing Sem;colon**
 
-© 2026 All Rights Reserved
+### Team Members
+
+| Name | LinkedIn | Email |
+|------|----------|-------|
+| **[Neel Shah]** | [LinkedIn](www.linkedin.com/in/neel-shah-077128300) | [neelshah18102004@gmail.com](mailto:neelshah18102004@gmail.com) |
+| **[Varun Patel]** | [LinkedIn](https://www.linkedin.com/in/varun9804patell/) | [varunpatels2004@gmail.com](mailto:varunpatels2004@gmail.com) |
+| **[Jinal Vasita]** | [LinkedIn](https://www.linkedin.com/in/jinal-vasita-6bba831b4) | [jinal.n.vasita@gmail.com](mailto:jinal.n.vasita@gmail.com) |
+| **[Yashvi Patel]** | [LinkedIn](linkedin.com/in/yashvi-patel-b17294300) | [patelyashvi1311@gmail.com](mailto:patelyashvi1311@gmail.com) |
+| **[Viranch Patel]** | [LinkedIn](www.linkedin.com/in/viranch-patel-430391315) | [viranchvishalpatel@gmail.com](mailto:viranchvishalpatel@gmail.com) |
+
+### 📧 Contact
+
+For collaboration, questions, or project inquiries, feel free to reach out to any team member via LinkedIn or email.
 
 ---
 
 ## 📄 License
 
 This project is proprietary software developed for railway wagon inspection automation.
+
+© 2026 Missing Sem;colon. All Rights Reserved
